@@ -4101,8 +4101,8 @@ a.contact-method:hover {
     .wa-bubble, .wa-label { transition: none; }
 }
 
-/* El isotipo central del diagrama ahora es un botón */
-button.sol-logo {
+/* El isotipo central del diagrama es un enlace a WhatsApp */
+a.sol-logo {
     padding: 0;
     font: inherit;
     cursor: pointer;
@@ -4110,7 +4110,7 @@ button.sol-logo {
 }
 
 /* Gana a la regla de entrada (.solutions-diagram.is-visible .sol-logo) */
-.solutions-diagram.is-visible button.sol-logo:hover {
+.solutions-diagram.is-visible a.sol-logo:hover {
     transform: translateY(-4px);
     box-shadow:
         inset 0 -3px 0 rgba(23, 52, 92, 0.06),
@@ -4120,7 +4120,7 @@ button.sol-logo {
         0 0 110px 22px rgba(63, 168, 154, 0.24);
 }
 
-.solutions-diagram.is-visible button.sol-logo:active {
+.solutions-diagram.is-visible a.sol-logo:active {
     transform: translateY(5px);
     box-shadow:
         inset 0 -3px 0 rgba(23, 52, 92, 0.06),
@@ -4130,12 +4130,12 @@ button.sol-logo {
         0 0 70px 14px rgba(63, 168, 154, 0.16);
 }
 
-.solutions-diagram.is-visible button.sol-logo:hover,
-.solutions-diagram.is-visible button.sol-logo:active {
+.solutions-diagram.is-visible a.sol-logo:hover,
+.solutions-diagram.is-visible a.sol-logo:active {
     transition: transform .2s ease, box-shadow .2s ease;
 }
 
-button.sol-logo:focus-visible {
+a.sol-logo:focus-visible {
     outline: 3px solid var(--color-accent);
     outline-offset: 6px;
 }
